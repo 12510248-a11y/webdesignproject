@@ -1,0 +1,45 @@
+/* Custom CSS untuk mempercantik tampilan */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+}
+
+/* Custom Navbar */
+.navbar-brand {
+    font-weight: 700;
+    color: #65676953 !important;
+}
+
+/* Custom Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://picsum.photos/1200/600?random=1');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 120px 0;
+}
+
+/* Custom Card hover effect */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+/* Custom Footer */
+footer {
+    background-color: #212529;
+    color: #f8f9fa;
+}
+
+footer a {
+    color: #adb5bd;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #696666;
+}
